@@ -1,6 +1,6 @@
 # Business analytics coursework
 
-I completed these ten Python notebooks at Shaheed Sukhdev College of Business Studies, University of Delhi. The [Power BI gallery](dashboards/) covers Olist and online sales.
+I completed these ten Python notebooks at Shaheed Sukhdev College of Business Studies, University of Delhi.
 
 ## Customer segmentation
 
